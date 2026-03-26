@@ -4,7 +4,7 @@ plugins {
     java
     application
     `maven-publish`
-    id("com.gradleup.shadow") version "9.3.2"
+    id("com.gradleup.shadow") version "9.4.0"
     id("org.jetbrains.gradle.plugin.idea-ext") version "1.3"
 }
 
